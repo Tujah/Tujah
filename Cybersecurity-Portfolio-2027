@@ -1,1 +1,44 @@
+# Cybersecurity Portfolio 2027
 
+Welcome to my cybersecurity portfolio.
+
+I'm documenting my practical learning, hands-on labs, security investigations and projects as I develop my skills in cybersecurity.
+
+## Areas of Focus
+
+### 1. SOC & Blue Team
+- Security monitoring
+- Log analysis
+- Incident investigation
+- SIEM fundamentals
+
+### 2. Ethical Hacking
+- Network reconnaissance
+- Vulnerability assessment
+- Web application security
+- Security testing in authorised labs
+
+### 3. Governance, Risk & Compliance (GRC)
+- Risk assessment
+- Security policies
+- Information security fundamentals
+- NIST Cybersecurity Framework
+
+## Tools & Technologies
+
+- Linux
+- Kali Linux
+- Nmap
+- Wireshark
+- Wazuh
+- Burp Suite
+
+## Projects
+
+Projects will be added as I complete practical exercises and independent investigations.
+
+Each project will include its objectives, methodology, findings and lessons learned.
+
+## Disclaimer
+
+All security testing documented here is performed in authorised labs or on systems where permission has been granted.
