@@ -1,36 +1,37 @@
-👋 Hello, I'm Heritage Olatuja
+# 👋 Hi, I'm Heritage Olatuja
 
-Cybersecurity Learner | SOC | Ethical Hacking | GRC
-I'm a cybersecurity learner developing practical skills across different areas of information security.
-I recently completed my cybersecurity training at TS Academy, where I studied:
-Security Operations Centre (SOC)
-Ethical Hacking
-Governance, Risk and Compliance (GRC)
+### Cybersecurity Learner | SOC | Ethical Hacking | GRC
 
-🛠️ Tools & Technologies
+I'm building practical skills in cybersecurity, with an interest in understanding how systems are protected, vulnerabilities are identified, and security risks are managed.
 
-Linux
-Kali Linux
-Nmap
-Wireshark
-Wazuh
+I recently completed my cybersecurity training at TS Academy, where I explored three key areas:
 
-🎯 My Focus
+- Security Operations Centre (SOC)
+- Ethical Hacking
+- Governance, Risk and Compliance (GRC)
 
-Developing practical cybersecurity skills.
-Building hands-on security projects.
-Learning through labs and independent investigations.
-Documenting my progress and sharing what I learn.
+## 🛠️ Tools & Technologies
 
-📂 My Cybersecurity Portfolio
+- Linux
+- Kali Linux
+- Nmap
+- Wireshark
+- Wazuh
 
-I'll be using this GitHub profile to document my labs, projects, technical reports and continuous learning.
+## 🎯 Current Goals
 
-🤝 Connect With Me
+- Strengthen my technical cybersecurity skills.
+- Build independent, hands-on security projects.
+- Develop practical experience through security labs.
+- Document my learning and share useful technical insights.
 
-LinkedIn:
+## 📂 Projects
 
-X:
-[https://x.com/Tujah6](https://x.com/Tujah6)
+I'm currently developing my cybersecurity portfolio. This section will feature my practical labs, investigations and technical reports.
 
-Currently learning. Constantly building. Always improving.
+## 🤝 Connect With Me
+
+- LinkedIn: [Add your LinkedIn URL]
+- X: [Add your X profile URL]
+
+**Learning. Building. Improving.**
