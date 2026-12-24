@@ -29,6 +29,8 @@ I'll be using this GitHub profile to document my labs, projects, technical repor
 🤝 Connect With Me
 
 LinkedIn:
-X:[https://x.com/Tujah6](https://x.com/Tujah6)
+
+X:
+[https://x.com/Tujah6](https://x.com/Tujah6)
 
 Currently learning. Constantly building. Always improving.
